@@ -3,14 +3,14 @@
     <channel>
         <title>Safiy</title>
         <item>
-            <title>0.9.0-beta.8</title>
-            <pubDate>Sat, 21 Nov 2026 11:47:02 -0500</pubDate>
+            <title>0.9.0-beta.9</title>
+            <pubDate>Fri, 27 Nov 2026 12:05:09 -0500</pubDate>
             <link>https://github.com/Nourchkair/Safiy-Releases/releases</link>
-            <sparkle:version>0.9.8</sparkle:version>
-            <sparkle:shortVersionString>0.9.0-beta.8</sparkle:shortVersionString>
+            <sparkle:version>0.9.9</sparkle:version>
+            <sparkle:shortVersionString>0.9.0-beta.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Nourchkair/Safiy-Releases/releases/download/v0.9.0-beta.8/Safiy-0.9.0-beta.8.zip" length="23116362" type="application/octet-stream" sparkle:edSignature="vE94gYvSkU5KtYmzEoZw9MbUukSTR5D2qZgsiVW/73YkSaSby6BUVWeSxLTP2yNJPytmvm0e9rXZu1epW+guDw==" />
+            <enclosure url="https://github.com/Nourchkair/Safiy-Releases/releases/download/v0.9.0-beta.9/Safiy-0.9.0-beta.9.zip" length="23192627" type="application/octet-stream" sparkle:edSignature="SvoZVH3MqUPH0TDqGzwwyQ1fSWZx4tauW0kuIiplmXC41ME8DRSUyWlDMjlPm0AgTOj/A3irc7093/zWq7GeBQ==" />
         <sparkle:channel>beta</sparkle:channel></item>
     </channel>
 </rss>
